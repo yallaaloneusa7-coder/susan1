@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+  <!-- Navbar -->
+  <nav class="navbar">
+
+    <!-- Logo -->
+    <div class="logo">
+      <a href="index.html">Mahesh
+        
+      </a>
+    </div>
+
+    <!-- Nav Links -->
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about us.html">About</a></li>
+      <li><a href="Services.html">Services</a></li>
+      <li><a href="blogs.html">Blogs</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+  </nav>
+
+ <div>
+
+
+  <form action="">
+
+<label for="firstdigit">firstdigit</label>
+<input type="numder" id="firstdigit" name="firstdigit">
+
+<label for="seconddigite">seconddigite</label>
+<input type="number"  id="seconddigite"  name="seconddigite">
+
+<button type="submit">add</button>
+  
+  <p>answer: <span id="answer"></span></p>
+  </form>
+ </div>
+ 
+
+
+
+<script>
+let a = document.getElementById("firstdigit");
+let b = document.getElementById("seconddigite"); 
+
+document.querySelector("form").addEventListener("submit", function(e){
+  e.preventDefault();
+  let sum = parseInt(a.value) + parseInt(b.value)
+  document.getElementById("answer").textContent = sum;
+})
+
+
+</script>
+
+
+ 
+ 
+
+
+
+<body>
+  <html></html>
+</body>
